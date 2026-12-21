@@ -14,3 +14,7 @@ def test_negative():
 
 def test_exempt():
     assert preview(1000, 0) == "Total: 10.00"
+
+
+def test_preview_includes_tax():
+    assert preview(1000, 200) == "Total: 12.00"
