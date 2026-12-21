@@ -8,5 +8,5 @@ def total(subtotal, tax):
 
 
 def preview(subtotal, tax):
-    amount = subtotal
+    amount = total(subtotal, tax)
     return f"Total: {amount / 100:.2f}"
